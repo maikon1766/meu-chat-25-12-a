@@ -1,0 +1,51 @@
+{
+  "name": "meu-chat-25-12-a-teste-12261440",
+  "version": "1.0.0",
+  "description": "meu-chat-25-12-A (teste 12261440)",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7891,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikon1766.meuchat2512a.nteste12261440.pc",
+    "productName": "meu-chat-25-12-A (teste 12261440)",
+    "executableName": "meu-chat-25-12-a-teste-12261440",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "meu-chat-25-12-A (teste 12261440)",
+      "artifactName": "meu-chat-25-12-a-teste-12261440-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "meu-chat-25-12-a-teste-12261440-sem-instalar.exe"
+    }
+  }
+}
